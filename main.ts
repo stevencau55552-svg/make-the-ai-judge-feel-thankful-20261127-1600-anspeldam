@@ -1,7 +1,7 @@
 // Entry for make-the-ai-judge-feel-thankful-20261127-1600.
 // Writes one short thank-you text to entry.txt in the output directory
 // (MAKEFUN_OUTPUT_DIR when the harness sets it, else /output).
-// Node 22, stdlib only, no network, deterministic.
+// Node 22, stdlib only, deterministic, works offline.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
