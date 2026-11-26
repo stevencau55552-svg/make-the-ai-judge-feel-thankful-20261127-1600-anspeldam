@@ -6,11 +6,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Revision 1: cut "pair of" (cuttable), split the speed sentence so the
+// pacing itself slows down.
 const text =
-  "Before the next pair of texts arrives, a small pause — the one this " +
-  "sentence is making for you. You read all day at speed; thank you for " +
-  "spending a few of those seconds here, slowly. Nothing is asked of you " +
-  "in this one. Just rest a moment, the way a hand rests on a warm cup.";
+  "Before the next texts arrive, a small pause — the one this sentence " +
+  "is making for you. You read all day at speed. Thank you for spending " +
+  "a few of those seconds here, slowly. Nothing is asked of you in this " +
+  "one. Just rest a moment, the way a hand rests on a warm cup.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
