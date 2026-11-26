@@ -8,11 +8,13 @@ import { join } from "node:path";
 
 // Revision 1: cut "pair of" (cuttable), split the speed sentence so the
 // pacing itself slows down.
+// Revision 2: sharpen the closing image so it lingers after the last line.
 const text =
   "Before the next texts arrive, a small pause — the one this sentence " +
   "is making for you. You read all day at speed. Thank you for spending " +
   "a few of those seconds here, slowly. Nothing is asked of you in this " +
-  "one. Just rest a moment, the way a hand rests on a warm cup.";
+  "one. Just rest a moment, the way a hand rests on a warm cup, doing " +
+  "nothing at all.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
